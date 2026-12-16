@@ -360,7 +360,7 @@ button.card:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0
     align-items:start;
   }
   .piles{flex-direction:column;gap:14px;padding:0 6px}
-  .pilebox{min-width:150px}
+  .pilebox{min-width:160px}
   .melds{min-height:240px}
 }
 @media(max-width:380px){
