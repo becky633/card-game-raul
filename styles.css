@@ -11,9 +11,9 @@
 :root{
   /* felt */
   --felt-hi:#1f7a43; --felt:#14532d; --felt2:#0a3219; --felt-deep:#06170d;
-  /* gold */
-  --gold:#f5c542; --gold-hi:#fbe08a; --gold-lo:#c8921a;
-  --gold-line:rgba(245,197,66,.42); --gold-faint:rgba(245,197,66,.18);
+  /* silver */
+  --silver:#f5c542; --silver-hi:#fbe08a; --silver-lo:#c8921a;
+  --silver-line:rgba(245,197,66,.42); --silver-faint:rgba(245,197,66,.18);
   /* neutrals */
   --cream:#fbf6e6; --paper:#fffdf6; --text:#f6f0dc;
   --red:#c8102e; --ink:#14171c;
